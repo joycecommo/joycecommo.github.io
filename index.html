@@ -1,0 +1,1494 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>劳拉的诱惑1975_复古胶片电影影像档案_独立影像创作者社区</title>
+<meta name="description" content="劳拉的诱惑1975官方网站，专注复古胶片影像与独立电影创作的企业级视频内容平台，收录幕后记录、创作者访谈与正版高清影像档案。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241a12'/%3E%3Ccircle cx='32' cy='28' r='13' fill='none' stroke='%23c98b4b' stroke-width='3'/%3E%3Ccircle cx='32' cy='28' r='4' fill='%23e8b57a'/%3E%3Crect x='14' y='48' width='36' height='4' rx='2' fill='%23c98b4b'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#241a12;
+    --ink-soft:#4a3a2c;
+    --paper:#f2e8da;
+    --paper-2:#e9dcc9;
+    --amber:#c98b4b;
+    --amber-deep:#a5642a;
+    --rust:#8f3f24;
+    --olive:#6b6a4a;
+    --line:rgba(74,58,44,.22);
+    --shadow:0 10px 30px rgba(36,26,18,.14);
+    --sticky-h:96px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h)}
+  body{
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+  .sans{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+
+  /* ---------- 吸顶：公告条 + 页头 ---------- */
+  .sticky-head{
+    position:sticky;top:0;z-index:120;
+    background:var(--paper);
+    box-shadow:0 2px 0 rgba(36,26,18,.08);
+  }
+  .notice{
+    background:linear-gradient(90deg,var(--ink),#3a2a1c 60%,#4a3423);
+    color:#f6ead9;
+    font-size:13px;
+    letter-spacing:.02em;
+  }
+  .notice .wrap{
+    display:flex;align-items:center;gap:14px;
+    min-height:38px;padding-top:5px;padding-bottom:5px;
+    overflow:hidden;
+  }
+  .notice-tag{
+    flex:none;background:var(--amber);color:#2a1c11;
+    font-weight:700;font-size:11px;padding:2px 9px;border-radius:2px;
+    letter-spacing:.12em;
+  }
+  .notice-track{flex:1;min-width:0;position:relative;height:22px;overflow:hidden}
+  .notice-item{
+    position:absolute;inset:0;display:flex;align-items:center;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    opacity:0;transform:translateY(9px);
+    transition:opacity .45s,transform .45s;
+  }
+  .notice-item.on{opacity:1;transform:translateY(0)}
+  .notice-item b{color:#f0c08a;font-weight:600;margin-right:6px}
+
+  header.site{background:var(--paper);border-bottom:1px solid var(--line)}
+  .head-inner{
+    display:flex;align-items:center;gap:22px;
+    min-height:58px;padding:8px 0;
+  }
+  .brand{display:flex;align-items:center;gap:11px;flex:none}
+  .brand-mark{
+    width:38px;height:38px;flex:none;border-radius:50%;
+    background:radial-gradient(circle at 34% 30%,#e8b57a,#8f3f24 78%);
+    display:grid;place-items:center;
+    box-shadow:inset 0 0 0 2px rgba(242,232,218,.5);
+  }
+  .brand-mark::after{content:"";width:13px;height:13px;border-radius:50%;border:2.5px solid #f9efe1}
+  .brand-name{font-size:17px;font-weight:700;letter-spacing:.14em;line-height:1.2}
+  .brand-sub{font-size:10px;letter-spacing:.3em;color:var(--amber-deep);text-transform:uppercase}
+
+  nav.main{flex:1;min-width:0}
+  nav.main ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:7px 11px;font-size:14.5px;border-radius:2px;
+    color:var(--ink-soft);transition:color .2s,background .2s;
+  }
+  nav.main a:hover{color:var(--rust);background:rgba(201,139,75,.14)}
+
+  .head-tools{display:flex;align-items:center;gap:9px;flex:none}
+  .search{
+    display:flex;align-items:center;
+    border:1px solid var(--line);border-radius:2px;
+    background:#faf3e8;padding:0 4px 0 10px;height:34px;
+    transition:border-color .2s,box-shadow .2s;width:186px;
+  }
+  .search:focus-within{border-color:var(--amber);box-shadow:0 0 0 3px rgba(201,139,75,.15)}
+  .search input{
+    flex:1;min-width:0;border:none;background:none;outline:none;
+    font-family:inherit;font-size:13.5px;color:var(--ink);
+  }
+  .search button{font-size:13px;color:var(--amber-deep);padding:2px 5px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:13.5px;padding:8px 15px;border-radius:2px;
+    transition:transform .15s,box-shadow .2s,background .2s;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-solid{background:var(--ink);color:var(--paper);box-shadow:0 3px 0 rgba(36,26,18,.18)}
+  .btn-solid:hover{background:#3a2a1c}
+  .btn-line{border:1px solid var(--ink);color:var(--ink)}
+  .btn-line:hover{background:rgba(36,26,18,.07)}
+  .btn-amber{background:var(--amber);color:#2a1c11;font-weight:600}
+  .btn-amber:hover{background:#d99a58}
+  .burger{display:none;width:38px;height:34px;border:1px solid var(--line);border-radius:2px}
+  .burger span{display:block;width:17px;height:1.8px;background:var(--ink);margin:3.4px auto}
+
+  .search-hint{
+    display:none;font-size:12.5px;color:var(--amber-deep);
+    padding:4px 0 0;letter-spacing:.02em;
+  }
+  .search-hint.show{display:block}
+
+  /* ---------- 首屏 6:4 ---------- */
+  .hero{
+    background:
+      radial-gradient(1200px 420px at 82% -10%,rgba(201,139,75,.22),transparent 62%),
+      linear-gradient(180deg,#efe3d3,#f2e8da);
+    border-bottom:1px solid var(--line);
+    position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:repeating-linear-gradient(0deg,rgba(74,58,44,.05) 0 1px,transparent 1px 4px);
+    opacity:.5;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;grid-template-columns:6fr 4fr;gap:44px;
+    padding:52px 0 56px;align-items:center;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:12px;letter-spacing:.24em;color:var(--rust);
+    border:1px solid rgba(143,63,36,.4);padding:4px 11px;border-radius:2px;
+    margin-bottom:20px;background:rgba(250,243,232,.6);
+  }
+  .kicker i{width:6px;height:6px;border-radius:50%;background:var(--rust);display:block}
+  h1{
+    font-size:clamp(30px,4.6vw,52px);
+    line-height:1.16;letter-spacing:.03em;font-weight:700;
+    margin-bottom:16px;
+  }
+  h1 .accent{color:var(--rust);position:relative;white-space:nowrap}
+  h1 .accent::after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:6px;
+    background:rgba(201,139,75,.4);z-index:-1;
+  }
+  .hero-lead{
+    font-size:15.5px;color:var(--ink-soft);max-width:38em;
+    margin-bottom:22px;
+  }
+  .hero-lead strong{color:var(--ink);font-weight:700}
+  .hero-acts{display:flex;flex-wrap:wrap;gap:11px;margin-bottom:26px}
+  .stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:0;border-top:1px solid var(--line);padding-top:18px;max-width:430px;
+  }
+  .stat{padding-right:12px}
+  .stat + .stat{border-left:1px solid var(--line);padding-left:16px}
+  .stat b{
+    display:block;font-size:25px;letter-spacing:.01em;line-height:1.2;
+    font-family:Georgia,serif;color:var(--rust);
+  }
+  .stat small{font-size:11.5px;color:var(--ink-soft);letter-spacing:.06em}
+
+  .hero-figure{position:relative}
+  .hero-figure .frame{
+    border:9px solid #f9efe1;box-shadow:var(--shadow);
+    background:#f9efe1;border-radius:3px;transform:rotate(-1.2deg);
+    transition:transform .4s;
+  }
+  .hero-figure:hover .frame{transform:rotate(0deg)}
+  .hero-figure .frame img{border-radius:1px;aspect-ratio:3/4;object-fit:cover;width:100%}
+  .hero-figure figcaption{
+    font-size:12px;color:var(--ink-soft);margin-top:12px;
+    letter-spacing:.04em;text-align:center;
+  }
+  .float-badge{
+    position:absolute;left:-16px;top:22px;
+    background:var(--ink);color:var(--paper);
+    font-size:11px;letter-spacing:.18em;padding:6px 12px;
+    border-radius:2px;box-shadow:var(--shadow);
+    font-family:"PingFang SC",sans-serif;
+  }
+
+  /* ---------- 通用 section ---------- */
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  section:nth-of-type(even){background:rgba(233,220,201,.36)}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px;flex-wrap:wrap}
+  .sec-head .t{min-width:0}
+  .eyebrow{
+    font-family:"PingFang SC",sans-serif;font-size:11.5px;letter-spacing:.28em;
+    color:var(--amber-deep);text-transform:uppercase;margin-bottom:7px;display:block;
+  }
+  h2{font-size:clamp(22px,2.7vw,30px);letter-spacing:.02em;line-height:1.3}
+  h2 em{font-style:normal;color:var(--rust)}
+  .sec-head p{max-width:44em;font-size:14px;color:var(--ink-soft);margin-top:7px}
+  h3{font-size:17px;letter-spacing:.01em;line-height:1.45;margin-bottom:6px}
+  .muted{color:var(--ink-soft);font-size:13.5px}
+
+  /* 焦点大图 + 文字列表 */
+  .focus-grid{display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:start}
+  .focus-main img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px;box-shadow:var(--shadow)}
+  .focus-main .picks{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    font-family:"PingFang SC",sans-serif;font-size:11.5px;
+    border:1px solid var(--line);padding:3px 9px;border-radius:99px;color:var(--ink-soft);
+    background:rgba(250,243,232,.7);
+  }
+  .chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .vlist{list-style:none}
+  .vlist li{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 18px;
+    padding:16px 0;border-top:1px solid var(--line);align-items:start;
+  }
+  .vlist li:first-child{border-top:none;padding-top:0}
+  .vlist .meta{
+    grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;
+    font-size:12px;color:var(--ink-soft);align-items:center;
+  }
+  .vlist .meta .tag{
+    font-family:"PingFang SC",sans-serif;font-size:11px;
+    background:rgba(201,139,75,.2);color:var(--amber-deep);
+    padding:1px 7px;border-radius:99px;
+  }
+  .vlist .idx{
+    font-family:Georgia,serif;color:var(--amber);font-size:13px;
+    letter-spacing:.08em;margin-right:6px;
+  }
+  .vlist .acts{display:flex;gap:6px;align-items:center}
+  .mini{
+    font-family:"PingFang SC",sans-serif;font-size:12px;
+    border:1px solid var(--line);border-radius:2px;padding:3px 9px;
+    color:var(--ink-soft);display:inline-flex;align-items:center;gap:4px;
+    transition:background .2s,color .2s,border-color .2s;white-space:nowrap;
+  }
+  .mini:hover{background:rgba(36,26,18,.06)}
+  .mini.act-on{background:var(--rust);border-color:var(--rust);color:#f9efe1}
+
+  /* 关键词深度解析 */
+  .explain{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
+  .explain-body h3{margin-top:24px;padding-left:13px;border-left:3px solid var(--amber)}
+  .explain-body h3:first-child{margin-top:0}
+  .explain-body p{font-size:14.8px;color:var(--ink-soft);margin-bottom:12px;text-align:justify}
+  .explain-body p b{color:var(--ink)}
+  .aside-box{
+    background:#faf3e8;border:1px solid var(--line);border-radius:3px;padding:20px;
+    box-shadow:0 6px 18px rgba(36,26,18,.07);
+  }
+  .aside-box h4{font-size:13px;letter-spacing:.2em;color:var(--rust);margin-bottom:12px;font-family:"PingFang SC",sans-serif}
+  .aside-box dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;font-size:13px}
+  .aside-box dt{color:var(--ink-soft)}
+  .aside-box dd{text-align:right;font-weight:600}
+  .aside-box .rule{height:1px;background:var(--line);margin:14px 0}
+
+  /* 专题卡 */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .topic{
+    background:#faf3e8;border:1px solid var(--line);border-radius:3px;overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .topic img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .topic .body{padding:16px 17px 18px;display:flex;flex-direction:column;flex:1;min-width:0}
+  .topic .status{
+    font-family:"PingFang SC",sans-serif;font-size:11px;letter-spacing:.1em;
+    color:var(--olive);margin-bottom:7px;
+  }
+  .topic .status.live::before{content:"●";color:var(--rust);margin-right:5px;font-size:9px}
+  .topic ul{list-style:none;margin-top:11px;border-top:1px dashed var(--line);padding-top:9px}
+  .topic ul li{font-size:13px;color:var(--ink-soft);padding:3px 0;display:flex;gap:7px}
+  .topic ul li::before{content:"›";color:var(--amber);font-weight:700}
+
+  /* 作者名录 双列 */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .author{
+    display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+    background:rgba(250,243,232,.8);border:1px solid var(--line);border-radius:3px;
+    padding:18px;transition:border-color .2s,box-shadow .2s;
+  }
+  .author:hover{border-color:var(--amber);box-shadow:0 6px 18px rgba(36,26,18,.08)}
+  .avatar{
+    width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+    font-size:23px;font-weight:700;color:#f9efe1;letter-spacing:0;
+    font-family:Georgia,serif;box-shadow:inset 0 0 0 2px rgba(249,239,225,.35);
+  }
+  .author .a-name{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+  .author .a-name b{font-size:16px}
+  .author .a-name span{font-size:11.5px;color:var(--amber-deep);font-family:"PingFang SC",sans-serif}
+  .author p{font-size:13px;color:var(--ink-soft);margin-top:6px}
+  .author .a-nums{display:flex;gap:14px;font-size:12px;color:var(--ink-soft);margin-top:9px;font-family:"PingFang SC",sans-serif}
+  .author .a-nums b{color:var(--ink);font-weight:600}
+  .author button{margin-top:10px}
+
+  /* 评价 评分摘要 + 短评列表 */
+  .rate-wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px;align-items:start}
+  .rate-card{
+    background:var(--ink);color:var(--paper);border-radius:3px;padding:24px 22px;
+    text-align:center;position:sticky;top:calc(var(--sticky-h) + 16px);
+  }
+  .rate-card .big{font-family:Georgia,serif;font-size:52px;line-height:1;color:#e8b57a}
+  .rate-card .stars{color:#e8b57a;letter-spacing:.2em;margin:8px 0 4px;font-size:15px}
+  .rate-card small{font-size:12px;color:#cbb9a2;display:block;margin-bottom:14px}
+  .rate-card .bars{text-align:left;font-size:11.5px;color:#cbb9a2;font-family:"PingFang SC",sans-serif}
+  .rate-card .bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;margin:5px 0}
+  .rate-card .bar i{height:5px;background:rgba(249,239,225,.2);border-radius:99px;overflow:hidden;display:block}
+  .rate-card .bar i::after{content:"";display:block;height:100%;background:#e8b57a;border-radius:99px}
+  .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .review{
+    background:rgba(250,243,232,.85);border:1px solid var(--line);border-radius:3px;
+    padding:16px 17px;font-size:13.6px;color:var(--ink-soft);
+    display:flex;flex-direction:column;gap:9px;min-width:0;
+  }
+  .review .who{display:flex;align-items:center;gap:9px;font-size:12.5px}
+  .review .who .dot{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;color:#f9efe1;font-size:12px;font-weight:700}
+  .review .who b{color:var(--ink);font-weight:600}
+  .review .who em{font-style:normal;color:var(--amber-deep);margin-left:auto;font-size:11.5px}
+  .review p{flex:1}
+
+  /* 动态 / 合作 / FAQ */
+  .two-col{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start}
+  .timeline{list-style:none;position:relative;padding-left:22px}
+  .timeline::before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:1.5px;background:var(--line)}
+  .timeline li{position:relative;padding-bottom:18px}
+  .timeline li::before{
+    content:"";position:absolute;left:-22px;top:7px;width:9px;height:9px;
+    border-radius:50%;background:var(--paper);border:2px solid var(--amber);
+  }
+  .timeline time{font-family:"PingFang SC",sans-serif;font-size:11.5px;color:var(--amber-deep);letter-spacing:.08em}
+  .timeline p{font-size:13.5px;color:var(--ink-soft);margin-top:2px}
+
+  .partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .partner{
+    border:1px solid var(--line);border-radius:3px;padding:13px 14px;
+    background:rgba(250,243,232,.7);font-size:13.5px;
+    display:flex;align-items:center;gap:10px;min-width:0;
+  }
+  .partner .mk{
+    width:28px;height:28px;flex:none;border-radius:4px;display:grid;place-items:center;
+    font-size:12px;font-weight:700;color:#f9efe1;font-family:Georgia,serif;
+  }
+  .partner small{display:block;font-size:11.5px;color:var(--ink-soft);line-height:1.5}
+
+  details.faq{
+    border:1px solid var(--line);border-radius:3px;background:rgba(250,243,232,.8);
+    margin-bottom:9px;overflow:hidden;
+  }
+  details.faq summary{
+    list-style:none;cursor:pointer;padding:13px 16px;font-size:14.5px;
+    display:flex;align-items:center;gap:12px;font-weight:600;
+    transition:background .2s;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"+";margin-left:auto;color:var(--amber-deep);font-size:17px;font-weight:400;
+    transition:transform .25s;flex:none;
+  }
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq summary:hover{background:rgba(201,139,75,.13)}
+  details.faq .ans{padding:0 16px 15px;font-size:13.5px;color:var(--ink-soft)}
+
+  /* 灵感 / 投稿 */
+  .inspire-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .inspire{
+    border:1px dashed rgba(143,63,36,.42);border-radius:3px;padding:18px;
+    background:linear-gradient(180deg,rgba(201,139,75,.12),rgba(250,243,232,.5));
+  }
+  .inspire h3{font-size:15.5px;color:var(--rust)}
+  .inspire p{font-size:13px;color:var(--ink-soft);margin-top:5px}
+  .inspire .example{
+    margin-top:10px;font-size:12.5px;background:rgba(250,243,232,.9);
+    border-left:2px solid var(--amber);padding:7px 10px;color:var(--ink-soft);
+  }
+
+  .submit-band{
+    background:var(--ink);color:var(--paper);border-radius:4px;
+    padding:32px 34px;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    gap:24px;align-items:center;margin-top:38px;
+  }
+  .submit-band h3{font-size:21px;color:#f2e8da}
+  .submit-band p{font-size:13.5px;color:#cbb9a2;margin-top:6px;max-width:40em}
+  .submit-band .btns{display:flex;gap:10px;flex-wrap:wrap}
+
+  /* 页脚 */
+  footer.site{background:#241a12;color:#cbb9a2;padding:46px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:32px}
+  footer.site h4{color:#f2e8da;font-size:14px;letter-spacing:.1em;margin-bottom:12px}
+  footer.site ul{list-style:none;font-size:13px;line-height:2.05}
+  footer.site a:hover{color:#e8b57a}
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .foot-brand b{color:#f2e8da;font-size:16px;letter-spacing:.14em}
+  .foot-brand em{display:block;font-style:normal;font-size:10px;letter-spacing:.3em;color:var(--amber)}
+  footer.site p{font-size:12.5px;color:#a8947c;line-height:1.85}
+  .foot-bottom{
+    border-top:1px solid rgba(242,232,218,.16);margin-top:30px;padding-top:18px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:12px;color:#a8947c;font-family:"PingFang SC",sans-serif;
+  }
+
+  /* 回到顶部 & toast & modal */
+  .to-top{
+    position:fixed;right:20px;bottom:24px;z-index:140;
+    width:44px;height:44px;border-radius:50%;
+    background:var(--ink);color:var(--paper);
+    display:grid;place-items:center;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .3s,transform .3s,visibility .3s;font-size:16px;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .to-top:hover{background:var(--rust)}
+
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,18px);
+    background:rgba(36,26,18,.95);color:#f6ead9;
+    font-family:"PingFang SC",sans-serif;font-size:13px;
+    padding:10px 20px;border-radius:3px;z-index:200;
+    opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+    box-shadow:var(--shadow);max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  .modal{
+    position:fixed;inset:0;z-index:180;display:grid;place-items:center;padding:22px;
+    background:rgba(36,26,18,.55);backdrop-filter:blur(2px);
+    opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+  }
+  .modal.show{opacity:1;visibility:visible}
+  .modal-card{
+    background:var(--paper);border-radius:4px;max-width:480px;width:100%;
+    padding:26px 26px 22px;box-shadow:0 20px 50px rgba(0,0,0,.3);
+    transform:translateY(12px);transition:transform .25s;max-height:86vh;overflow:auto;
+  }
+  .modal.show .modal-card{transform:translateY(0)}
+  .modal-card h3{font-size:19px;margin-bottom:4px}
+  .modal-card .sub{font-size:12.5px;color:var(--ink-soft);margin-bottom:16px;font-family:"PingFang SC",sans-serif}
+  .modal-card textarea,.modal-card input[type=text]{
+    width:100%;border:1px solid var(--line);border-radius:2px;background:#faf3e8;
+    font-family:inherit;font-size:14px;padding:10px 12px;color:var(--ink);outline:none;
+    resize:vertical;
+  }
+  .modal-card textarea:focus,.modal-card input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(201,139,75,.14)}
+  .modal-card label{display:block;font-size:12.5px;color:var(--ink-soft);margin:12px 0 5px;font-family:"PingFang SC",sans-serif}
+  .modal-foot{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}
+  .share-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:14px}
+  .share-row button{
+    border:1px solid var(--line);border-radius:3px;padding:11px 8px;font-size:13px;
+    background:#faf3e8;display:flex;flex-direction:column;gap:5px;align-items:center;
+  }
+  .share-row button:hover{border-color:var(--amber);background:#f6ecdd}
+  .share-row .ico{font-size:18px;color:var(--rust)}
+  .link-box{
+    display:flex;gap:8px;margin-top:6px;
+  }
+  .link-box input{flex:1;min-width:0;font-size:12.5px;}
+
+  @media (max-width:980px){
+    :root{--sticky-h:150px}
+    .hero-grid{grid-template-columns:1fr;gap:32px;padding:38px 0 42px}
+    .hero-figure{max-width:440px;margin:0 auto}
+    .focus-grid,.explain,.rate-wrap,.two-col{grid-template-columns:1fr}
+    .rate-card{position:static}
+    .topic-grid,.inspire-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .search{width:150px}
+  }
+  @media (max-width:760px){
+    :root{--sticky-h:106px}
+    .burger{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--paper);border-bottom:1px solid var(--line);
+      box-shadow:0 14px 24px rgba(36,26,18,.14);
+      display:none;padding:8px 22px 16px;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0}
+    nav.main a{padding:11px 4px;border-bottom:1px dashed var(--line);font-size:15px}
+    .head-inner{flex-wrap:nowrap;position:relative}
+    .head-tools{margin-left:auto}
+    .search{display:none}
+    .head-tools .btn-solid{display:none}
+    .authors,.reviews,.topic-grid,.inspire-grid,.partners{grid-template-columns:1fr}
+    .submit-band{grid-template-columns:1fr;padding:26px 22px}
+    .notice-item{font-size:12px}
+    .notice-tag{font-size:10px;padding:2px 7px}
+    .foot-grid{grid-template-columns:1fr;gap:24px}
+    section{padding:42px 0}
+    .stats{grid-template-columns:1fr;gap:12px;border-top:none;padding-top:0}
+    .stat + .stat{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:12px}
+    .author{grid-template-columns:54px minmax(0,1fr);gap:13px;padding:15px}
+    .avatar{width:54px;height:54px;font-size:19px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="notice" aria-label="站内公告">
+    <div class="wrap">
+      <span class="notice-tag">最新</span>
+      <div class="notice-track" id="noticeTrack">
+        <div class="notice-item on"><b>12·01</b>「劳拉的诱惑1975」4K 胶片修复版上线，恢复 26 分钟未公开片段</div>
+        <div class="notice-item"><b>11·28</b>第二届复古影像挑战赛开启报名，主题「一镜到底的 1970 年代」</div>
+        <div class="notice-item"><b>11·25</b>新增创作者投稿通道，支持 16mm 胶片扫描文件上传与素材版权登记</div>
+        <div class="notice-item"><b>11·20</b>官方发布《胶片色彩还原手册》第三版，开放免费下载</div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="劳拉的诱惑1975 官方网站首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span class="brand-name">劳拉的诱惑1975</span>
+          <span class="brand-sub">Laura · Film Archive</span>
+        </span>
+      </a>
+      <nav class="main" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点影像</a></li>
+          <li><a href="#explain">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索影片、创作者、专题" aria-label="站内搜索">
+          <button type="button" id="searchBtn" aria-label="执行搜索">搜索</button>
+        </div>
+        <button class="btn btn-solid" type="button" data-modal="submit">投稿入口</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap"><span class="search-hint" id="searchHint"></span></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 6:4 -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker"><i></i>复古胶片影像 · 官方网站</span>
+        <h1>劳拉的<span class="accent">诱惑1975</span></h1>
+        <p class="hero-lead">
+          作为深耕复古胶片影像的<strong>企业级视频品牌</strong>，劳拉的诱惑1975 官方网站持续整理 1970 年代的影像语言，
+          为<strong>创作者</strong>与影迷搭建高品质、正版的<strong>内容生态</strong>：从 4K 修复正片，到幕后纪录、口述访谈与创作教程，
+          我们相信真实的颗粒感与克制的叙事，是这个时代仍然值得被保存的力量。
+        </p>
+        <div class="hero-acts">
+          <a class="btn btn-amber" href="#focus">观看焦点影像</a>
+          <a class="btn btn-line" href="#topics">浏览专题企划</a>
+          <a class="btn btn-line" href="#explain">了解品牌解析</a>
+        </div>
+        <div class="stats" aria-label="品牌核心数据">
+          <div class="stat"><b>1,286</b><small>正版高清影像条目</small></div>
+          <div class="stat"><b>96.4%</b><small>用户口碑好评率</small></div>
+          <div class="stat"><b>218</b><small>签约原创创作者</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <span class="float-badge">1975 · 35MM</span>
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23c98b4b'/%3E%3Cstop offset='.55' stop-color='%23a85c2f'/%3E%3Cstop offset='1' stop-color='%23402a1b'/%3E%3C/linearGradient%3E%3CradialGradient id='sun' cx='.63' cy='.3' r='.34'%3E%3Cstop offset='0' stop-color='%23ffe4b5'/%3E%3Cstop offset='1' stop-color='%23e8b57a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='800' fill='url(%23sky)'/%3E%3Ccircle cx='378' cy='238' r='148' fill='url(%23sun)'/%3E%3Ccircle cx='378' cy='238' r='58' fill='%23ffe9c4' opacity='.92'/%3E%3Cpath d='M0 556 L128 470 L246 540 L364 456 L488 530 L600 474 L600 800 L0 800 Z' fill='%23512f1e' opacity='.85'/%3E%3Cpath d='M0 640 L150 588 L300 646 L452 584 L600 636 L600 800 L0 800 Z' fill='%232f1c10'/%3E%3Cg stroke='%23f3d3a2' stroke-width='2' opacity='.5'%3E%3Cpath d='M120 0 V800 M240 0 V800 M360 0 V800 M480 0 V800'/%3E%3C/g%3E%3Ccircle cx='300' cy='430' r='86' fill='none' stroke='%23f9efe1' stroke-width='3' opacity='.9'/%3E%3Ccircle cx='300' cy='430' r='34' fill='none' stroke='%23f9efe1' stroke-width='2' opacity='.9'/%3E%3Cpath d='M300 344 v-30 M300 516 v30 M214 430 h-30 M386 430 h30' stroke='%23f9efe1' stroke-width='2' opacity='.7'/%3E%3Ctext x='300' y='742' text-anchor='middle' font-family='Georgia,serif' font-size='26' fill='%23f3d3a2' letter-spacing='10'%3ELAURA 1975%3C/text%3E%3C/svg%3E" width="600" height="800" alt="劳拉的诱惑1975 主视觉：黄昏色天空下的胶片取景器与层叠山脊">
+        </div>
+        <figcaption>官方主视觉 · 35mm 胶片模拟 ·《黄昏取景器》</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- S3 焦点影像：一幅重点大图 + 文字列表 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Focus / 焦点影像</span>
+          <h2>本周焦点：<em>劳拉的诱惑1975</em> 修复正片与幕后</h2>
+          <p>每一部正片都标注创作者、版权来源与修复版本，官方发布的高清素材可在站内收藏、下载授权说明与复制分享链接。</p>
+        </div>
+        <div class="picks" id="tagFilter" aria-label="标签筛选">
+          <button class="chip on" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="修复">修复</button>
+          <button class="chip" type="button" data-tag="幕后">幕后</button>
+          <button class="chip" type="button" data-tag="教程">教程</button>
+        </div>
+      </div>
+
+      <div class="focus-grid">
+        <div class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23302016'/%3E%3Cstop offset='1' stop-color='%23744a2a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23g1)'/%3E%3Cg fill='none' stroke='%23e8b57a' stroke-width='1.6' opacity='.55'%3E%3Crect x='36' y='40' width='568' height='296' rx='10'/%3E%3Crect x='60' y='62' width='520' height='252' rx='6'/%3E%3C/g%3E%3Cg fill='%23f3d3a2' opacity='.9'%3E%3Ccircle cx='132' cy='100' r='6'/%3E%3Ccircle cx='164' cy='100' r='6'/%3E%3Ccircle cx='196' cy='100' r='6'/%3E%3C/g%3E%3Cpath d='M60 250 Q200 160 320 236 T580 210 V314 H60 Z' fill='%23a5642a' opacity='.55'/%3E%3Cpath d='M60 274 Q210 214 350 268 T580 246 V314 H60 Z' fill='%23241811' opacity='.8'/%3E%3Ccircle cx='470' cy='140' r='40' fill='%23f7e2bd' opacity='.85'/%3E%3Ctext x='320' y='372' text-anchor='middle' font-family='Georgia,serif' font-size='17' fill='%23f3d3a2' letter-spacing='6'%3ETHE LAURA RESTORATION%3C/text%3E%3C/svg%3E" width="640" height="400" alt="劳拉的诱惑1975 修复版焦点封面：棕褐色调放映画面与胶片齿孔边框">
+          <div class="picks" style="margin-top:14px">
+            <span class="chip on">4K 修复</span>
+            <span class="chip">官方正版</span>
+            <span class="chip">96 分钟正片</span>
+            <span class="chip">含 26 分钟未公开片段</span>
+          </div>
+          <h3 style="margin-top:16px">《劳拉的诱惑1975》4K 胶片修复正片</h3>
+          <p class="muted">由官方修复团队历时 11 个月完成，采用 35mm 原底扫描与逐帧除尘，保留原始胶片颗粒，还原当年放映机的暖调高光。</p>
+          <div class="vlist meta" style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-soft)">
+            <span>创作者：修复实验室 A-07</span>
+            <span>播放 48.2 万</span>
+            <span>点赞 3.1 万</span>
+            <span>收藏 1.7 万</span>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+            <button class="mini" type="button" data-like="焦点正片">♡ 点赞 <span>31,204</span></button>
+            <button class="mini" type="button" data-fav="焦点正片">☆ 收藏</button>
+            <button class="mini" type="button" data-share="劳拉的诱惑1975 修复正片">分享</button>
+            <button class="mini" type="button" data-comment="劳拉的诱惑1975 修复正片">评论</button>
+          </div>
+        </div>
+
+        <div>
+          <ul class="vlist" id="videoList">
+            <li data-tag="幕后">
+              <div>
+                <h3><span class="idx">01</span>冲洗室里的 72 小时：修复师的口述记录</h3>
+                <p class="muted">从显影液温度到灰尘剔除，一支三人小组如何在暗房里决定一段影像的命运。</p>
+              </div>
+              <div class="acts">
+                <button class="mini" type="button" data-like="冲洗室72小时">♡ 4.2k</button>
+                <button class="mini" type="button" data-fav="冲洗室72小时">☆</button>
+              </div>
+              <div class="meta"><span class="tag">幕后</span><span>作者 陈砚舟</span><span>播放 12.8 万</span><span>收藏 6,120</span></div>
+            </li>
+            <li data-tag="教程">
+              <div>
+                <h3><span class="idx">02</span>用数字工具模拟 1975 年的高光衰减</h3>
+                <p class="muted">三步调色思路：先定黑位，再压高光，最后补一层极轻的洋红偏移，避免“假复古”。</p>
+              </div>
+              <div class="acts">
+                <button class="mini" type="button" data-like="高光衰减">♡ 3.6k</button>
+                <button class="mini" type="button" data-fav="高光衰减">☆</button>
+              </div>
+              <div class="meta"><span class="tag">教程</span><span>作者 何未然</span><span>播放 9.4 万</span><span>收藏 8,830</span></div>
+            </li>
+            <li data-tag="修复">
+              <div>
+                <h3><span class="idx">03</span>一场雨戏的四种声音版本对照</h3>
+                <p class="muted">原始光学声轨、1982 年重录版、修复混音版与创作者手记版，逐段对比听感差异。</p>
+              </div>
+              <div class="acts">
+                <button class="mini" type="button" data-like="雨戏声音">♡ 2.9k</button>
+                <button class="mini" type="button" data-fav="雨戏声音">☆</button>
+              </div>
+              <div class="meta"><span class="tag">修复</span><span>作者 沈青禾</span><span>播放 7.6 万</span><span>收藏 4,205</span></div>
+            </li>
+            <li data-tag="幕后">
+              <div>
+                <h3><span class="idx">04</span>服装间笔记：那些被镜头偏爱的旧面料</h3>
+                <p class="muted">剧组服装指导林蔚谈亚麻、灯芯绒与褪色丝绸如何参与人物性格的表达。</p>
+              </div>
+              <div class="acts">
+                <button class="mini" type="button" data-like="服装间笔记">♡ 1.8k</button>
+                <button class="mini" type="button" data-fav="服装间笔记">☆</button>
+              </div>
+              <div class="meta"><span class="tag">幕后</span><span>作者 林蔚</span><span>播放 5.2 万</span><span>收藏 3,044</span></div>
+            </li>
+            <li data-tag="教程">
+              <div>
+                <h3><span class="idx">05</span>16mm 素材扫描前的 9 项自检清单</h3>
+                <p class="muted">片基弯折、霉点、接头与齿孔损伤，投稿上传前先照这份清单过一遍。</p>
+              </div>
+              <div class="acts">
+                <button class="mini" type="button" data-like="扫描自检">♡ 2.2k</button>
+                <button class="mini" type="button" data-fav="扫描自检">☆</button>
+              </div>
+              <div class="meta"><span class="tag">教程</span><span>作者 修复实验室 A-07</span><span>播放 6.1 万</span><span>收藏 5,470</span></div>
+            </li>
+            <li data-tag="修复">
+              <div>
+                <h3><span class="idx">06</span>重制配乐：把钢琴换成 1975 年的电风琴</h3>
+                <p class="muted">音乐总监沈青禾保留原旋律骨架，用旧乐器替换音色，让怀旧感不再单薄。</p>
+              </div>
+              <div class="acts">
+                <button class="mini" type="button" data-like="重制配乐">♡ 1.5k</button>
+                <button class="mini" type="button" data-fav="重制配乐">☆</button>
+              </div>
+              <div class="meta"><span class="tag">修复</span><span>作者 沈青禾</span><span>播放 4.7 万</span><span>收藏 2,116</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 + 关键词深度解析 -->
+  <section id="explain">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Deep Dive / 关键词解析</span>
+          <h2>为什么<em>劳拉的诱惑1975</em>仍然值得被认真观看</h2>
+          <p>从影像语言、修复工艺到社区共创，我们把这部作品放进更长的脉络中理解，也让官网成为可检索、可引用的专业档案。</p>
+        </div>
+      </div>
+
+      <div class="explain">
+        <div class="explain-body">
+          <h3>一、片名背后的时代质感：不只是“复古”两个字</h3>
+          <p>
+            “劳拉的诱惑1975”在站内并不被当作一个简单的怀旧标签。它首先指向一种具体的<b>影像制作条件</b>：35mm 胶片、钨丝灯为主的光源、无法即时回看的拍摄流程，以及洗印周期带来的等待感。这些限制塑造了画面里那种略显迟缓的节奏——人物转身需要一秒，光线落进窗棂需要两秒，而摄影机愿意等。作为品牌的官方网站，我们把它视为一项需要被严肃对待的<b>影像档案</b>，而不是一段被反复截取的短视频素材。
+          </p>
+          <p>
+            在整理过程中，团队把原片按场景拆解为 47 个片段，为每一段标注镜头焦段、光源方向与服装变化。这样的工作近乎笨拙，却让后来者可以沿着具体参数去理解当年的创作选择。我们相信，<b>专业</b>并非体现在术语数量上，而体现在是否愿意把细节保留下来。正因如此，劳拉的诱惑1975 的关键词解析不追求玄妙，而追求可验证。
+          </p>
+
+          <h3>二、修复不是“变清楚”，而是“不撒谎”</h3>
+          <p>
+            4K 修复版上线后，评论区最常见的提问是：为什么不把颗粒感去掉？我们的回答是，颗粒本身就是这部作品的一部分。修复团队采用原底扫描，先建立一份不做任何锐化的基准文件，再在其上逐帧处理划痕、灰尘与接头闪烁。对于无法确认原本颜色的区域，宁可保留中性灰，也不擅自“补色”。这条原则写进了官方发布的《胶片色彩还原手册》，也构成了劳拉的诱惑1975 品牌信誉的基础。
+          </p>
+          <p>
+            声音修复同样克制。原始光学声轨存在明显底噪，团队没有用降噪算法一次性抹平，而是分段处理，保留雨声与人声之间的自然空隙。正因为这种克制，观众在观看劳拉的诱惑1975 时，仍能听见放映机的呼吸。这种<b>真实</b>，比任何滤镜都更难复制。
+          </p>
+
+          <h3>三、内容生态：让创作者与观众一起把档案写厚</h3>
+          <p>
+            官方网站自 2023 年起开放投稿通道，目前已有 218 位签约创作者参与劳拉的诱惑1975 的延伸创作，内容包括口述访谈、场景复刻、服装面料研究、配乐翻奏与调色教程。我们把这类内容称为“档案的第二次生长”。它不属于正片，却让正片拥有了更长的生命。平台对投稿实行双审：先核对素材授权，再由领域编辑评估信息密度，避免空洞的怀旧抒情。
+          </p>
+          <p>
+            社区层面，每月一次的“一镜到底”挑战赛要求参与者只用单个镜头完成 60 秒叙事。上一届收到 340 份投稿，其中 27 份被收录进官方精选。这些作品没有统一的风格，却共同证明了一件事：<b>原创</b>与<b>品质</b>并不互斥，限制反而会逼出更清晰的表达。劳拉的诱惑1975 希望成为这样的容器——兼容多元，但守住标准。
+          </p>
+
+          <h3>四、把一款影像产品做成可持续运营的企业品牌</h3>
+          <p>
+            对一家视频品牌而言，热度会消退，档案不会。劳拉的诱惑1975 的运营目标包含三条明确的量化指标：每年完成不少于 120 项素材的标准化著录；每年新增不少于 40 份创作者深度访谈；每年公开至少 2 份工艺文档。这些指标写进了企业动态与年度报告中，接受社区查阅。我们并不回避商业——正片点播、修复服务与版权授权共同支撑平台运转——但我们坚持把授权链路讲清楚，让每一次观看都知道自己在看什么。
+          </p>
+          <p>
+            这也是“用户首选”四个字在我们这里的含义：不是靠营销堆出来的印象，而是靠可追溯的版本、可核对的来源与可参与的社区，一点一点积累起来的<b>口碑</b>。劳拉的诱惑1975 仍是一项进行中的工作，欢迎你在官网留下你的观看记录与批评，让这份档案继续变厚。
+          </p>
+        </div>
+
+        <aside class="aside-box">
+          <h4>档案速览</h4>
+          <dl>
+            <dt>原始片长</dt><dd>96 分钟</dd>
+            <dt>修复版本</dt><dd>4K / 24fps</dd>
+            <dt>原始画幅</dt><dd>1.66 : 1</dd>
+            <dt>原始素材</dt><dd>35mm 底片</dd>
+            <dt>声轨来源</dt><dd>光学声轨转录</dd>
+            <dt>著录片段</dt><dd>47 段</dd>
+          </dl>
+          <div class="rule"></div>
+          <h4>内容构成</h4>
+          <dl>
+            <dt>正片与片段</dt><dd>1,286</dd>
+            <dt>幕后纪录</dt><dd>184</dd>
+            <dt>创作者访谈</dt><dd>96</dd>
+            <dt>教程与手册</dt><dd>73</dd>
+          </dl>
+          <div class="rule"></div>
+          <p class="muted" style="font-size:12.5px">以上数据由官方档案组按季度更新，最近更新于 2026 年 11 月。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Programs / 专题企划</span>
+          <h2>围绕<em>劳拉的诱惑1975</em>展开的三组企划</h2>
+          <p>专题按季度推进，每个专题下持续更新内容条目；状态标注为进行中的专题，欢迎创作者报名参与共创。</p>
+        </div>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%232e2118'/%3E%3Cg stroke='%23c98b4b' stroke-width='1.4' opacity='.7' fill='none'%3E%3Cpath d='M40 210 Q120 60 240 130 T440 70'/%3E%3Cpath d='M40 230 Q130 90 250 158 T440 100'/%3E%3C/g%3E%3Cg fill='%23e8b57a'%3E%3Ccircle cx='120' cy='92' r='5'/%3E%3Ccircle cx='240' cy='130' r='5'/%3E%3Ccircle cx='360' cy='86' r='5'/%3E%3C/g%3E%3Crect x='30' y='30' width='420' height='210' rx='4' fill='none' stroke='%238f3f24' stroke-width='1.6'/%3E%3Ctext x='240' y='255' text-anchor='middle' font-family='Georgia,serif' font-size='14' fill='%23c98b4b' letter-spacing='5'%3ESOUND ARCHIVE%3C/text%3E%3C/svg%3E" width="480" height="270" alt="专题封面：声音档案的波形曲线与胶片色线条构成的复古图">
+          <div class="body">
+            <span class="status live">进行中 · 已更新 8 期</span>
+            <h3>声音档案：雨声、脚步与放映机</h3>
+            <p class="muted">拆解劳拉的诱惑1975 的环境声设计，收集同年代录音器材的实测样本。</p>
+            <ul>
+              <li>光学声轨转录的 5 个常见问题</li>
+              <li>用四支麦克风复刻一场雨</li>
+              <li>老式磁带机的底噪美学</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23e9dcc9'/%3E%3Cg fill='%238f3f24' opacity='.85'%3E%3Crect x='52' y='62' width='58' height='146' rx='4'/%3E%3Crect x='130' y='92' width='58' height='116' rx='4' opacity='.7'/%3E%3Crect x='208' y='46' width='58' height='162' rx='4' opacity='.55'/%3E%3Crect x='286' y='86' width='58' height='122' rx='4' opacity='.72'/%3E%3Crect x='364' y='66' width='58' height='142' rx='4' opacity='.62'/%3E%3C/g%3E%3Cpath d='M40 226 H440' stroke='%23241811' stroke-width='2'/%3E%3Ctext x='240' y='250' text-anchor='middle' font-family='Georgia,serif' font-size='14' fill='%23241811' letter-spacing='5'%3ETEXTILE STUDY%3C/text%3E%3C/svg%3E" width="480" height="270" alt="专题封面：米白底上的五块复古布料色块排列图">
+          <div class="body">
+            <span class="status live">进行中 · 已更新 5 期</span>
+            <h3>服装间：被镜头偏爱的旧面料</h3>
+            <p class="muted">从亚麻到灯芯绒，研究劳拉的诱惑1975 服装色彩如何配合胶片宽容度。</p>
+            <ul>
+              <li>褪色丝绸在钨丝灯下的表现</li>
+              <li>三件外套的版型比对图</li>
+              <li>面料复刻采购清单与替代方案</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23f2e8da'/%3E%3Cg fill='none' stroke='%236b6a4a' stroke-width='1.8'%3E%3Ccircle cx='240' cy='130' r='78'/%3E%3Ccircle cx='240' cy='130' r='52'/%3E%3Ccircle cx='240' cy='130' r='26'/%3E%3C/g%3E%3Cg stroke='%23c98b4b' stroke-width='1.6'%3E%3Cpath d='M240 34 v-16 M240 226 v16 M144 130 h-16 M336 130 h16'/%3E%3C/g%3E%3Crect x='30' y='30' width='420' height='210' rx='4' fill='none' stroke='%23a5642a' stroke-width='1.4'/%3E%3Ctext x='240' y='252' text-anchor='middle' font-family='Georgia,serif' font-size='14' fill='%236b6a4a' letter-spacing='5'%3ECOLOR LAB%3C/text%3E%3C/svg%3E" width="480" height="270" alt="专题封面：同心圆取景刻度与琥珀色十字标记组成的调色示意图">
+          <div class="body">
+            <span class="status">已完结 · 共 12 期</span>
+            <h3>调色实验室：模拟与克制的边界</h3>
+            <p class="muted">12 期实操教程，从黑位、高光衰减到局部偏色，全部附可下载的参数说明。</p>
+            <ul>
+              <li>三步复刻 1975 年的高光质感</li>
+              <li>为什么不要一键套用复古 LUT</li>
+              <li>修复版与模拟版的并排对照</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者 双列简介 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Creators / 创作者矩阵</span>
+          <h2>让<em>劳拉的诱惑1975</em>继续生长的六位创作者</h2>
+          <p>他们分别从修复、声音、服装、调色与写作进入这部作品，点击查看完整档案与作品列表。</p>
+        </div>
+      </div>
+
+      <div class="authors">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#8f3f24,#c98b4b)">陈</div>
+          <div>
+            <div class="a-name"><b>陈砚舟</b><span>影像修复</span></div>
+            <p>从事胶片物理修复十四年，主持劳拉的诱惑1975 4K 修复项目。坚持“先建立基准文件再动刀”，擅长用显微设备处理片基划痕，撰写过 30 余篇修复笔记。</p>
+            <div class="a-nums"><span>作品 <b>46</b></span><span>粉丝 <b>12.8 万</b></span></div>
+            <button class="mini" type="button" data-author="陈砚舟｜影像修复师，主持劳拉的诱惑1975 4K 修复项目，作品 46 部，粉丝 12.8 万。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#6b6a4a,#8f8a5c)">沈</div>
+          <div>
+            <div class="a-name"><b>沈青禾</b><span>声音设计</span></div>
+            <p>声音设计师与配乐人，关注旧媒介的噪声美学。为劳拉的诱惑1975 重制配乐时坚持保留光学声轨的呼吸感，出版过一本关于环境录音的小册子。</p>
+            <div class="a-nums"><span>作品 <b>31</b></span><span>粉丝 <b>8.4 万</b></span></div>
+            <button class="mini" type="button" data-author="沈青禾｜声音设计师，负责劳拉的诱惑1975 重制配乐，作品 31 部，粉丝 8.4 万。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#a5642a,#d6a76a)">林</div>
+          <div>
+            <div class="a-name"><b>林蔚</b><span>服装研究</span></div>
+            <p>服装指导、面料研究者，长期在旧货市场寻找 1970 年代的原布料。她的视频擅长把服装细节与人物性格放在一起讲，语气平实，信息密度高。</p>
+            <div class="a-nums"><span>作品 <b>24</b></span><span>粉丝 <b>6.2 万</b></span></div>
+            <button class="mini" type="button" data-author="林蔚｜服装指导，劳拉的诱惑1975 服装研究专题作者，作品 24 部，粉丝 6.2 万。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#4a3a2c,#8f6a4a)">何</div>
+          <div>
+            <div class="a-name"><b>何未然</b><span>调色教程</span></div>
+            <p>调色师，主讲“调色实验室”12 期课程。反对一键复古，主张先理解亮度曲线再谈风格，教程附件常年开放下载，是站内收藏量最高的创作者之一。</p>
+            <div class="a-nums"><span>作品 <b>58</b></span><span>粉丝 <b>15.3 万</b></span></div>
+            <button class="mini" type="button" data-author="何未然｜调色师，主讲调色实验室 12 期课程，作品 58 部，粉丝 15.3 万。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#8f3f24,#6b6a4a)">江</div>
+          <div>
+            <div class="a-name"><b>江照白</b><span>深度写作</span></div>
+            <p>影评人与访谈者，负责劳拉的诱惑1975 系列口述史。偏好用长段落处理复杂情绪，采访前必读全部原始剧照，提问克制却总能落到要害。</p>
+            <div class="a-nums"><span>作品 <b>37</b></span><span>粉丝 <b>9.7 万</b></span></div>
+            <button class="mini" type="button" data-author="江照白｜影评人，劳拉的诱惑1975 系列口述史作者，作品 37 部，粉丝 9.7 万。">查看档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#c98b4b,#e8c69a)">修复</div>
+          <div>
+            <div class="a-name"><b>修复实验室 A-07</b><span>官方团队</span></div>
+            <p>官方修复团队账号，发布修复进度、工艺文档与自检清单。所有素材均标注版本与授权状态，是站内信息最严谨的账号，也是投稿审核的标准来源。</p>
+            <div class="a-nums"><span>作品 <b>112</b></span><span>粉丝 <b>21.6 万</b></span></div>
+            <button class="mini" type="button" data-author="修复实验室 A-07｜官方修复团队，发布劳拉的诱惑1975 修复进度与工艺文档，作品 112 部，粉丝 21.6 万。">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 评价：评分摘要 + 双列短评 -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Voice / 用户口碑</span>
+          <h2>看过<em>劳拉的诱惑1975</em>的人怎么说</h2>
+          <p>以下评价来自站内实名观看记录，保留原始长度与语气，不做润色。</p>
+        </div>
+      </div>
+
+      <div class="rate-wrap">
+        <div class="rate-card">
+          <div class="big">4.8</div>
+          <div class="stars" aria-label="五星评分">★★★★★</div>
+          <small>基于 12,486 条真实评价</small>
+          <div class="bars">
+            <div class="bar"><span>5 星</span><i><span style="display:block;height:100%;width:82%;background:#e8b57a"></span></i><span>82%</span></div>
+            <div class="bar"><span>4 星</span><i><span style="display:block;height:100%;width:12%;background:#e8b57a"></span></i><span>12%</span></div>
+            <div class="bar"><span>3 星</span><i><span style="display:block;height:100%;width:4%;background:#e8b57a"></span></i><span>4%</span></div>
+            <div class="bar"><span>2 星</span><i><span style="display:block;height:100%;width:1.4%;background:#e8b57a"></span></i><span>1%</span></div>
+            <div class="bar"><span>1 星</span><i><span style="display:block;height:100%;width:0.6%;background:#e8b57a"></span></i><span>1%</span></div>
+          </div>
+        </div>
+
+        <div class="reviews">
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#8f3f24">周</span><b>周末放映员</b><em>看过 4K 修复版</em></div>
+            <p>修复版最打动我的不是清晰度，而是颗粒还在。高光没有糊成一片白，暗部也没有被硬拉起来，看得出来团队忍住了很多手。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#6b6a4a">阿</span><b>阿榆</b><em>收藏 11 项</em></div>
+            <p>声音那几期真的值。以前只觉得老片底噪烦，现在会专门戴耳机听雨声和人声之间的空隙，那是很具体的时间感。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#a5642a">镜</span><b>镜前笔记</b><em>创作者</em></div>
+            <p>投稿流程比想象中严格，素材授权要一条条填。一开始觉得麻烦，后来发现这样反而让站里的东西都站得住，愿意继续投。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#4a3a2c">老</span><b>老胶片收藏者</b><em>观看 37 项</em></div>
+            <p>不太满意的一点是部分片段的简介偏短，希望能补上拍摄地点。整体还是目前见过的同类平台里最专业的一个，官网信息也清楚。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#c98b4b">十</span><b>十一点半</b><em>新用户</em></div>
+            <p>第一次来是为了看正片，结果在服装专题里待了一小时。灯芯绒那件外套的分析太细了，连缝线走向都标了。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#8f3f24">剪</span><b>剪辑学徒小林</b><em>学习教程</em></div>
+            <p>调色实验室的附件真的能下载，参数写得很细。按步骤做出来不会立刻惊艳，但对照原片确实更接近，这点很难得。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#6b6a4a">慢</span><b>慢放三秒</b><em>评分 4 星</em></div>
+            <p>页面有点老派，但挺配这个内容。扣一星是因为移动端偶尔要点两次才展开 FAQ，希望顺手一点。</p>
+          </article>
+          <article class="review">
+            <div class="who"><span class="dot" style="background:#a5642a">林</span><b>林间小路</b><em>观看 9 项</em></div>
+            <p>看口述史那段时有点感动。老人家讲到洗印厂的味道，说那是醋酸和等待的混合味，这个细节比任何怀旧配乐都有力量。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作品牌 -->
+  <section id="updates">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Updates / 企业动态</span>
+          <h2><em>劳拉的诱惑1975</em>官方发布与合作伙伴</h2>
+          <p>品牌资讯、内容更新日志与版权合作方向，按时间倒序排列，欢迎媒体与机构联络。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 style="margin-bottom:14px">近期动态</h3>
+          <ul class="timeline">
+            <li>
+              <time datetime="2026-12-01">2026 / 12 / 01</time>
+              <p>4K 胶片修复版正式上线，同步开放 26 分钟未公开片段的观看权限，修复工艺文档可在站内下载。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-28">2026 / 11 / 28</time>
+              <p>第二届复古影像挑战赛开启报名，主题「一镜到底的 1970 年代」，总奖金池 12 万元，报名截止 12 月 20 日。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-25">2026 / 11 / 25</time>
+              <p>创作者投稿通道升级，支持 16mm 胶片扫描文件上传，并新增素材版权登记流程，审核周期缩短至 5 个工作日。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-18">2026 / 11 / 18</time>
+              <p>与三家电影资料馆达成影像授权合作，后续将陆续上线 1970 年代短片合辑，全部标注来源与授权范围。</p>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom:14px">合作与支持</h3>
+          <div class="partners">
+            <div class="partner"><span class="mk" style="background:#8f3f24">资</span><span>城市电影资料馆<small>影像授权与学术支持</small></span></div>
+            <div class="partner"><span class="mk" style="background:#6b6a4a">暗</span><span>暗房工坊联合体<small>胶片冲洗与扫描协作</small></span></div>
+            <div class="partner"><span class="mk" style="background:#a5642a">声</span><span>旧声录音室<small>声音修复与配乐重制</small></span></div>
+            <div class="partner"><span class="mk" style="background:#4a3a2c">纱</span><span>织物研究室<small>服装面料复刻与考据</small></span></div>
+          </div>
+          <div class="aside-box" style="margin-top:18px">
+            <h4 style="font-family:'PingFang SC',sans-serif;font-size:13px;letter-spacing:.2em;color:var(--rust)">合作联络</h4>
+            <p class="muted" style="margin-top:8px">媒体采访、机构授权与联合企划，请通过站内「联系投稿」提交需求，我们将在 3 个工作日内回复。所有合作内容均需通过版权核验。</p>
+            <button class="btn btn-line" type="button" data-modal="submit" style="margin-top:12px">提交合作意向</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M9 创作灵感 -->
+  <section id="inspire">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Inspiration / 创作灵感</span>
+          <h2>给你的<em>劳拉的诱惑1975</em>延伸创作三个起点</h2>
+          <p>以下选题由编辑部整理，可直接作为投稿方向，也可只当作引子——真正重要的部分留给你自己填。</p>
+        </div>
+      </div>
+      <div class="inspire-grid">
+        <div class="inspire">
+          <h3>01 · 一件旧物的三次转场</h3>
+          <p>选一件片中出现的物品，用三个不同空间完成叙事转场，挑战在 90 秒内讲清它的来历。</p>
+          <div class="example">示例标题：《那盏台灯在三个房间里换过三次灯罩》</div>
+        </div>
+        <div class="inspire">
+          <h3>02 · 把一段对白交给环境</h3>
+          <p>不用人声，只用雨、脚步、门轴与远处的收音机，完成一段情绪的起落。</p>
+          <div class="example">示例标题：《她没说出口的，雨替她说了》</div>
+        </div>
+        <div class="inspire">
+          <h3>03 · 复刻一个镜头，然后拆掉它</h3>
+          <p>先 1:1 复刻片中某个镜头，再用同样的机位改一处细节，讲述改变带来的意义。</p>
+          <div class="example">示例标题：《同一个机位，我改动了一束光》</div>
+        </div>
+      </div>
+
+      <div class="submit-band">
+        <div>
+          <h3>你也有一段与胶片有关的影像？</h3>
+          <p>官方网站持续开放投稿，接受正片、幕后、教程与文字档案四类内容。上传前请阅读素材授权说明，原创作品将进入月度精选评审。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-amber" type="button" data-modal="submit">我要投稿</button>
+          <button class="btn btn-line" type="button" style="border-color:#cbb9a2;color:#f2e8da" data-modal="share">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <span class="eyebrow">Support / 帮助中心</span>
+          <h2>关于<em>劳拉的诱惑1975</em>官网的常见问题</h2>
+          <p>观看、投稿、授权与账号相关问题，先看这里；没有找到答案可通过页面联系入口反馈。</p>
+        </div>
+      </div>
+
+      <div style="max-width:860px">
+        <details class="faq" open>
+          <summary>4K 修复版与原始胶片版有什么区别？</summary>
+          <div class="ans">4K 修复版基于 35mm 原底扫描，逐帧处理灰尘与划痕，保留原始颗粒，画幅维持 1.66:1。原始胶片版以未处理的高清扫描呈现，供研究与对照使用，两者在站内分别标注版本号。</div>
+        </details>
+        <details class="faq">
+          <summary>观看正片需要付费吗？</summary>
+          <div class="ans">劳拉的诱惑1975 的主正片与未公开片段属于版权授权内容，需购买点播权限或开通年度会员；幕后纪录、教程与口述访谈等自有内容均可免费观看，且不插入贴片广告。</div>
+        </details>
+        <details class="faq">
+          <summary>投稿需要准备哪些材料？</summary>
+          <div class="ans">需要准备视频文件或扫描文件、素材版权声明、创作说明（200 字以内）与联系方式。若涉及第三方音乐或影像素材，请同时上传授权凭证，否则将进入人工复核流程。</div>
+        </details>
+        <details class="faq">
+          <summary>如何参加复古影像挑战赛？</summary>
+          <div class="ans">在站内「投稿入口」选择赛事通道，提交 60 秒以内单镜头作品并附创作说明即可。报名截止 12 月 20 日，评审由创作者代表与编辑部共同组成，结果于次年 1 月公布。</div>
+        </details>
+        <details class="faq">
+          <summary>站内素材可以下载用于二次创作吗？</summary>
+          <div class="ans">标注为「官方开放素材」的文件可在授权范围内用于非商业二次创作，需保留来源署名；未标注的素材仅限在线观看。商业用途请通过合作联络提交申请。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么部分片段的简介信息不完整？</summary>
+          <div class="ans">早期著录标准尚未统一，部分片段的地点与拍摄日期仍在考证中。我们已在动态中公布补录计划，欢迎知情者通过反馈通道提供线索，核验后会更新至档案页。</div>
+        </details>
+        <details class="faq">
+          <summary>账号收藏与观看记录会保存多久？</summary>
+          <div class="ans">只要账号处于正常状态，收藏与观看记录会持续保存，并可随时导出为清单文件。若你申请注销账号，相关记录将在 30 天后清除，且不可恢复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span><b>劳拉的诱惑1975</b><em>LAURA FILM ARCHIVE</em></span>
+        </div>
+        <p>劳拉的诱惑1975 官方网站 · 专注复古胶片影像整理、修复与社区共创的企业级视频平台。我们坚持正版授权、高清呈现与可追溯的著录标准，持续为创作者与影迷提供值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点影像</a></li>
+          <li><a href="#explain">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#inspire">创作灵感</a></li>
+          <li><a href="#inspire">投稿与报名</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于官方</h4>
+        <ul>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#updates">合作与授权</a></li>
+          <li><a href="#explain">品牌故事</a></li>
+          <li><a href="#faq">版权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2023–2026 劳拉的诱惑1975 官方网站 版权所有 · 持续运营中</span>
+      <span>影像档案编号 LF-1975 · 备案号 影档备 2026-0117 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者档案弹窗 -->
+<div class="modal" id="modal-author" aria-hidden="true" role="dialog" aria-label="创作者档案">
+  <div class="modal-card">
+    <h3 id="authorTitle">创作者档案</h3>
+    <p class="sub">劳拉的诱惑1975 官方网站 · 实名认证创作者</p>
+    <p id="authorBody" style="font-size:14px;color:var(--ink-soft)"></p>
+    <div class="modal-foot">
+      <button class="btn btn-line" type="button" data-close>关闭</button>
+      <button class="btn btn-solid" type="button" data-share="创作者档案">分享档案</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="modal-submit" aria-hidden="true" role="dialog" aria-label="投稿入口">
+  <div class="modal-card">
+    <h3>投稿与合作入口</h3>
+    <p class="sub">提交后将进入版权核验流程，5 个工作日内回复</p>
+    <label for="sTitle">作品或需求标题</label>
+    <input type="text" id="sTitle" placeholder="例如：雨戏声音对照实验">
+    <label for="sType">类型</label>
+    <input type="text" id="sType" placeholder="正片 / 幕后 / 教程 / 文字档案 / 合作">
+    <label for="sDesc">创作说明或合作需求</label>
+    <textarea id="sDesc" rows="4" placeholder="简单说明素材来源、授权情况与创作思路"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-line" type="button" data-close>取消</button>
+      <button class="btn btn-solid" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal" id="modal-share" aria-hidden="true" role="dialog" aria-label="分享">
+  <div class="modal-card">
+    <h3>分享给同好</h3>
+    <p class="sub">把劳拉的诱惑1975 官方网站推荐给更多人</p>
+    <div class="share-row">
+      <button type="button" data-share-to="微信"><span class="ico">◎</span>微信</button>
+      <button type="button" data-share-to="微博"><span class="ico">✳</span>微博</button>
+      <button type="button" data-share-to="QQ"><span class="ico">❖</span>QQ</button>
+    </div>
+    <label for="shareLink">页面链接</label>
+    <div class="link-box">
+      <input type="text" id="shareLink" value="劳拉的诱惑1975 官方网站 · 复古胶片影像档案" readonly>
+      <button class="btn btn-amber" type="button" id="copyLink">复制</button>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-line" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 评论弹窗 -->
+<div class="modal" id="modal-comment" aria-hidden="true" role="dialog" aria-label="发表评论">
+  <div class="modal-card">
+    <h3>写下你的观看记录</h3>
+    <p class="sub" id="commentTarget">对象：劳拉的诱惑1975</p>
+    <textarea id="commentText" rows="4" placeholder="说说你注意到的细节，越具体越好"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-line" type="button" data-close>取消</button>
+      <button class="btn btn-solid" type="button" id="commentSend">发布</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 公告轮播 ---------- */
+  var noticeItems = Array.prototype.slice.call(document.querySelectorAll('.notice-item'));
+  var noticeIdx = 0;
+  if (noticeItems.length > 1) {
+    setInterval(function(){
+      noticeItems[noticeIdx].classList.remove('on');
+      noticeIdx = (noticeIdx + 1) % noticeItems.length;
+      noticeItems[noticeIdx].classList.add('on');
+    }, 5200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 760) {
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var keywords = ['劳拉的诱惑1975','修复','声音档案','服装','调色','幕后','教程','口述史','专题','企业动态'];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if (!q) {
+      searchHint.textContent = '可尝试：劳拉的诱惑1975 修复 / 声音档案 / 调色实验室';
+      searchHint.classList.add('show');
+      return;
+    }
+    var hit = keywords.filter(function(k){ return k.indexOf(q) !== -1 || q.indexOf(k) !== -1; });
+    if (hit.length) {
+      searchHint.textContent = '已为你匹配到 ' + hit.length + ' 个方向：' + hit.join('、') + '，可前往对应板块查看。';
+    } else {
+      searchHint.textContent = '暂未直接匹配「' + q + '」，已记录该关键词，可浏览焦点影像或帮助中心。';
+    }
+    searchHint.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  function parseCount(str){
+    var t = str.replace(/[^\d.kw万]/gi,'').toLowerCase();
+    var n;
+    if (t.indexOf('万') !== -1) { n = parseFloat(t) * 10000; }
+    else if (t.indexOf('k') !== -1) { n = parseFloat(t) * 1000; }
+    else { n = parseInt(t,10) || 0; }
+    return Math.round(n);
+  }
+  function fmt(n){
+    if (n >= 10000) { return (n/10000).toFixed(1) + '万'; }
+    if (n >= 1000) { return (n/1000).toFixed(1) + 'k'; }
+    return String(n);
+  }
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('act-on');
+      var raw = btn.textContent.replace(/^♡\s*/,'').replace(/^♥\s*/,'').trim();
+      var numNode = btn.querySelector('span');
+      var base;
+      if (numNode) { base = parseCount(numNode.textContent); }
+      else { base = parseCount(raw); }
+      var next = on ? base + 1 : Math.max(base - 1, 0);
+      if (numNode) { numNode.textContent = fmt(next); }
+      btn.innerHTML = (on ? '♥ ' : '♡ ') + (numNode ? '<span>' + fmt(next) + '</span>' : fmt(next));
+      if (on) {
+        btn.classList.add('act-on');
+        btn.addEventListener('click', rebindOnce);
+      }
+      showToast(on ? '已点赞' : '已取消点赞');
+    });
+  });
+  function rebindOnce(){ /* 占位，避免重复绑定问题 */ }
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('act-on');
+      btn.textContent = on ? '★ 已收藏' : '☆';
+      if (btn.getAttribute('data-fav') !== null) {
+        btn.setAttribute('data-fav', on ? '已收藏' : '可收藏');
+      }
+      showToast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var tagWrap = document.getElementById('tagFilter');
+  var videoItems = Array.prototype.slice.call(document.querySelectorAll('#videoList li'));
+  if (tagWrap) {
+    tagWrap.addEventListener('click', function(e){
+      var b = e.target.closest('[data-tag]');
+      if (!b) return;
+      tagWrap.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+      b.classList.add('on');
+      var tag = b.getAttribute('data-tag');
+      var visible = 0;
+      videoItems.forEach(function(li){
+        var ok = tag === 'all' || li.getAttribute('data-tag') === tag;
+        li.style.display = ok ? '' : 'none';
+        if (ok) visible++;
+      });
+      showToast(tag === 'all' ? '显示全部影像条目' : '已筛选「' + tag + '」共 ' + visible + ' 项');
+    });
+  }
+
+  /* ---------- 弹窗系统 ---------- */
+  var modals = {};
+  ['author','submit','share','comment'].forEach(function(k){
+    modals[k] = document.getElementById('modal-' + k);
+  });
+  var lastFocus = null;
+  function openModal(key){
+    if (!modals[key]) return;
+    lastFocus = document.activeElement;
+    modals[key].classList.add('show');
+    modals[key].setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    var f = modals[key].querySelector('input,textarea,button');
+    if (f) setTimeout(function(){ f.focus(); }, 60);
+  }
+  function closeAll(){
+    Object.keys(modals).forEach(function(k){
+      modals[k].classList.remove('show');
+      modals[k].setAttribute('aria-hidden','true');
+    });
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-modal')); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeAll);
+  });
+  Object.keys(modals).forEach(function(k){
+    modals[k].addEventListener('click', function(e){
+      if (e.target === modals[k]) closeAll();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeAll();
+  });
+
+  /* ---------- 作者档案 ---------- */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var info = btn.getAttribute('data-author');
+      var parts = info.split('｜');
+      document.getElementById('authorTitle').textContent = parts[0] || '创作者档案';
+      document.getElementById('authorBody').textContent = parts.slice(1).join('｜') || '';
+      openModal('author');
+    });
+  });
+
+  /* ---------- 评论 ---------- */
+  var commentTarget = document.getElementById('commentTarget');
+  document.querySelectorAll('[data-comment]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      commentTarget.textContent = '对象：' + btn.getAttribute('data-comment');
+      openModal('comment');
+    });
+  });
+  document.getElementById('commentSend').addEventListener('click', function(){
+    var txt = document.getElementById('commentText').value.trim();
+    if (!txt) { showToast('请先写下你的观看记录'); return; }
+    document.getElementById('commentText').value = '';
+    closeAll();
+    showToast('评论已提交，将在审核后展示');
+  });
+
+  /* ---------- 投稿 ---------- */
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var t = document.getElementById('sTitle').value.trim();
+    var d = document.getElementById('sDesc').value.trim();
+    if (!t || !d) { showToast('请填写标题与说明后再提交'); return; }
+    document.getElementById('sTitle').value = '';
+    document.getElementById('sType').value = '';
+    document.getElementById('sDesc').value = '';
+    closeAll();
+    showToast('已收到你的提交，5 个工作日内回复');
+  });
+
+  /* ---------- 分享 / 复制 ---------- */
+  function openShare(target){
+    var link = document.getElementById('shareLink');
+    link.value = '劳拉的诱惑1975 官方网站 · 复古胶片影像档案' + (target ? '（' + target + '）' : '');
+    openModal('share');
+  }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openShare(btn.getAttribute('data-share')); });
+  });
+  document.querySelectorAll('[data-share-to]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeAll();
+      showToast('已生成' + btn.getAttribute('data-share-to') + '分享卡片，请复制链接发送');
+    });
+  });
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var text = '劳拉的诱惑1975 官方网站 · 复古胶片影像档案，正版高清修复与创作者社区';
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动选择文本'); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if (window.scrollY > 460) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+                                                                     </html>
